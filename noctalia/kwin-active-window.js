@@ -129,6 +129,8 @@ function serializeWindow(window) {
     window.caption || "",
     desktopIdsFor(window),
     outputNameFor(window),
+    String(window.minimized),
+    String(window.minimizable),
   ].join(FIELD_SEP);
 }
 
@@ -169,6 +171,8 @@ function wireWindow(window) {
   if (typeof window.outputChanged !== "undefined") {
     window.outputChanged.connect(updateTracked);
   }
+  window.minimizedChanged.connect(updateTracked);
+  window.minimizeableChanged.connect(updateTracked);
 }
 
 workspace.windowActivated.connect(notify);
