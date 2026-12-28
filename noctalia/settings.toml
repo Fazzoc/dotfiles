@@ -245,8 +245,10 @@ clipboard_history_max_entries = 30
 font_family = "Red Hat Mono Medium"
 polkit_agent = true
 popup_borders = false
+popup_shadows = false
 settings_expand_all_groups = true
 settings_window_translucent = true
+show_close_buttons = false
 show_location = false
 
     [shell.launcher]
@@ -325,23 +327,23 @@ wallpaper_scheme = "m3-fruit-salad"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "kcolorscheme" ]
-    community_ids = [ "zen-browser" ]
+    community_ids = [ "zen-browser", "discord", "blender", "vscode", "heroiclauncher", "wayvr" ]
 
 [wallpaper]
 directory = "~/Pictures/Wallpapers"
 transition = [ "fade" ]
 
     [wallpaper.default]
-    path = "/home/fazzoc/Pictures/Wallpapers/art-lake.png"
+    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.last]
-    path = "/home/fazzoc/Pictures/Wallpapers/art-lake.png"
+    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/fazzoc/Pictures/Wallpapers/art-lake.png"
+    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/fazzoc/Pictures/Wallpapers/art-lake.png"
+    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/robert/Pictures/Wallpapers/art-lake.png"
@@ -369,7 +371,7 @@ hide_when_no_media = true
 [widget.taskbar]
 icon_scale = 1.1000000000000001
 item_spacing = 2
-pinned = [ "org.kde.dolphin", "app.zen_browser.zen", "org.kde.krita", "Blender", "io.github.shiftey.Desktop" ]
+pinned = [ "org.kde.dolphin", "app.zen_browser.zen", "org.kde.krita", "Blender", "org.desktop_plus.desktop-plus" ]
 pinned_opacity = 1.0
 
 [widget.volume]
