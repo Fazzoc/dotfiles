@@ -281,6 +281,7 @@ show_location = false
     shadow = false
     transparency_mode = "glass"
     wallpaper_placement = "floating"
+    wallpaper_show_names = false
 
     [shell.screenshot]
     append_mode_suffix = false
@@ -348,13 +349,14 @@ wallpaper_scheme = "m3-fruit-salad"
 
 [wallpaper]
 directory = "~/Pictures/Wallpapers"
+favorite = []
 transition = [ "fade" ]
 
     [wallpaper.default]
-    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
+    path = "/home/robert/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.last]
-    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
+    path = "/home/robert/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.monitors.DP-1]
     path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
@@ -363,7 +365,7 @@ transition = [ "fade" ]
     path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/robert/Pictures/Wallpapers/art-lake.png"
+    path = "/home/robert/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
 [weather]
 effects = false
