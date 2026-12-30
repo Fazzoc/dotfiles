@@ -31,7 +31,11 @@ binds {
     Mod+T repeat=false { spawn "kitty"; }
     Mod+E repeat=false { spawn "dolphin"; }
 
-    Mod+Space repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod { 
+        release { spawn-sh "noctalia msg panel-toggle launcher"; } 
+        }
+
+    Mod+Q repeat=false { close-window; }
 
     XF86AudioRaiseVolume { spawn-sh "noctalia msg volume-up"; }
     XF86AudioLowerVolume { spawn-sh "noctalia msg volume-down"; }
@@ -40,59 +44,39 @@ binds {
     XF86MonBrightnessUp { spawn-sh "noctalia msg brightness-up"; }
     XF86MonBrightnessDown { spawn-sh "noctalia msg brightness-down"; }
 
-    Mod+Q repeat=false { close-window; }
-
-    Mod+Left  { focus-column-left; }
-    Mod+Down  { focus-window-down; }
-    Mod+Up    { focus-window-up; }
-    Mod+Right { focus-column-right; }
-
-    Mod+Shift+Left  { focus-monitor-left; }
-    Mod+Shift+Down  { focus-monitor-down; }
-    Mod+Shift+Up    { focus-monitor-up; }
-    Mod+Shift+Right { focus-monitor-right; }
-
-    Mod+Ctrl+Left  { move-column-left; }
-    Mod+Ctrl+Down  { move-window-to-monitor-down; }
-    Mod+Ctrl+Up    { move-window-to-monitor-up; }
-    Mod+Ctrl+Right { move-column-right; }
-
+    Mod+Up    { focus-window-or-monitor-up; }
+    Mod+Down  { focus-window-or-monitor-down; }
+    Mod+Left  { focus-column-or-monitor-left; }
+    Mod+Right { focus-column-or-monitor-right; }
     Mod+Home { focus-column-first; }
     Mod+End  { focus-column-last; }
+
+    Mod+Ctrl+Up    { move-window-to-monitor-up; }
+    Mod+Ctrl+Down  { move-window-to-monitor-down; }
+    Mod+Ctrl+Left  { move-column-left-or-to-monitor-left; }
+    Mod+Ctrl+Right { move-column-right-or-to-monitor-right; }
     Mod+Ctrl+Home { move-column-to-first; }
     Mod+Ctrl+End  { move-column-to-last; }
 
-    Mod+Shift+Ctrl+Left  { move-column-to-monitor-left; }
-    Mod+Shift+Ctrl+Down  { move-column-to-monitor-down; }
-    Mod+Shift+Ctrl+Up    { move-column-to-monitor-up; }
-    Mod+Shift+Ctrl+Right { move-column-to-monitor-right; }
-
-    Mod+WheelScrollRight      { focus-column-right; }
     Mod+WheelScrollLeft       { focus-column-left; }
-    Mod+Ctrl+WheelScrollRight { move-column-right; }
-    Mod+Ctrl+WheelScrollLeft  { move-column-left; }
-
-    Mod+Shift+WheelScrollDown      { focus-column-right; }
+    Mod+WheelScrollRight      { focus-column-right; }
     Mod+Shift+WheelScrollUp        { focus-column-left; }
-    Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
+    Mod+Shift+WheelScrollDown      { focus-column-right; }
+
+    Mod+Ctrl+WheelScrollLeft  { move-column-left; }
+    Mod+Ctrl+WheelScrollRight { move-column-right; }
     Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
+    Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
 
     Mod+Alt+Left { consume-or-expel-window-left; }
     Mod+Alt+Right{ consume-or-expel-window-right; }
-
-    Mod+Ctrl+Alt+Left  { consume-window-into-column; }
     Mod+Ctrl+Alt+Right { expel-window-from-column; }
 
-    Mod+R { switch-preset-column-width; }
-    Mod+Shift+R { switch-preset-window-height; }
     Mod+Ctrl+R { reset-window-height; }
     Mod+F { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
 
-    Mod+Ctrl+F { expand-column-to-available-width; }
-
     Mod+C { center-column; }
-
     Mod+Ctrl+C { center-visible-columns; }
 
     Mod+V       { toggle-window-floating; }
@@ -100,8 +84,15 @@ binds {
 
     Mod+W { toggle-column-tabbed-display; }
 
-    Mod+Shift+S { screenshot; }
+    Mod+Shift+S { spawn-sh "noctalia msg screenshot-region"; }
+
+    Mod+Tab { spawn-sh "noctalia msg window-switcher"; }
+    Alt+Tab { spawn-sh "noctalia msg window-switcher"; }
     
-    Mod+Escape { spawn-sh "noctalia msg panel-toggle session"; }
-    XF86PowerOff { spawn-sh "noctalia msg panel-toggle session"; }
+    Mod+Escape {
+        release { spawn-sh "noctalia msg panel-toggle session"; }
+        }
+    XF86PowerOff {
+        release { spawn-sh "noctalia msg panel-toggle session"; }
+        }
 }

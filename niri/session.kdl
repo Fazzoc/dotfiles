@@ -10,11 +10,9 @@ environment {
     QT_STYLE_OVERRIDE "Darkly"
 }
 
-spawn-at-startup "/usr/libexec/kf6/polkit-kde-authentication-agent-1"
-spawn-at-startup "noctalia"
-
-config-notification {
-    disable-failed
+debug {
+  honor-xdg-activation-with-invalid-serial
 }
 
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+spawn-at-startup "/usr/libexec/kf6/polkit-kde-authentication-agent-1"
+spawn-at-startup "noctalia"
