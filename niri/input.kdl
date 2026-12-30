@@ -58,15 +58,15 @@ binds {
     Mod+Ctrl+Home { move-column-to-first; }
     Mod+Ctrl+End  { move-column-to-last; }
 
-    Mod+WheelScrollLeft       { focus-column-left; }
-    Mod+WheelScrollRight      { focus-column-right; }
-    Mod+Shift+WheelScrollUp        { focus-column-left; }
-    Mod+Shift+WheelScrollDown      { focus-column-right; }
+    Mod+WheelScrollUp        { focus-window-or-monitor-up; }
+    Mod+WheelScrollDown      { focus-window-or-monitor-down; }
+    Mod+WheelScrollLeft       { focus-column-or-monitor-left; }
+    Mod+WheelScrollRight      { focus-column-or-monitor-right; }
 
-    Mod+Ctrl+WheelScrollLeft  { move-column-left; }
-    Mod+Ctrl+WheelScrollRight { move-column-right; }
-    Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
-    Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
+    Mod+Ctrl+WheelScrollUp   { move-window-to-monitor-up; }
+    Mod+Ctrl+WheelScrollDown { move-window-to-monitor-down; }
+    Mod+Ctrl+WheelScrollLeft  { move-column-left-or-to-monitor-left; }
+    Mod+Ctrl+WheelScrollRight { move-column-right-or-to-monitor-right; }
 
     Mod+Alt+Left { consume-or-expel-window-left; }
     Mod+Alt+Right{ consume-or-expel-window-right; }
