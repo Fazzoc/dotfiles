@@ -87,8 +87,10 @@ binds {
     Mod+Shift+S { spawn-sh "noctalia msg screenshot-region"; }
 
     Mod+Tab { spawn-sh "noctalia msg window-switcher"; }
+    Mod+Shift+Tab { spawn-sh "noctalia msg window-switcher reverse"; }
     Alt+Tab { spawn-sh "noctalia msg window-switcher"; }
-    
+    Alt+Shift+Tab { spawn-sh "noctalia msg window-switcher reverse"; }
+
     Mod+Escape {
         release { spawn-sh "noctalia msg panel-toggle session"; }
         }
