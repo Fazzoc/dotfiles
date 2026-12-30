@@ -6,7 +6,6 @@ krita/Krita/*.sqlite
 krita/Krita/*.bundle
 /noctalia/clipboard
 /noctalia/plugin-cache
-/noctalia/community-templates
 /noctalia/plugins/sources/community
 noctalia/notification_history.json
 /noctalia/community-palettes

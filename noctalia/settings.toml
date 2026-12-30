@@ -345,7 +345,7 @@ wallpaper_scheme = "m3-fruit-salad"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "kcolorscheme" ]
-    community_ids = [ "zen-browser", "discord", "blender", "vscode", "heroiclauncher", "wayvr" ]
+    community_ids = [ "zen-browser", "discord", "blender", "zed", "heroiclauncher", "wayvr" ]
 
 [wallpaper]
 directory = "~/Pictures/Wallpapers"
@@ -353,10 +353,10 @@ favorite = []
 transition = [ "fade" ]
 
     [wallpaper.default]
-    path = "/home/robert/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
+    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.last]
-    path = "/home/robert/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
+    path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
 
     [wallpaper.monitors.DP-1]
     path = "/home/fazzoc/Pictures/Wallpapers/andreas-rocha-201-mountains-and-oceans.jpg"
